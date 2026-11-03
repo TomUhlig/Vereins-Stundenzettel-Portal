@@ -1,1 +1,13 @@
-{"version":1,"coaches":[{"id":"marko-puskaric","label":"Marko Puskaric"}]}
+{
+  "version": 1,
+  "coaches": [
+    {
+      "id": "marko-puskaric",
+      "label": "Marko Puskaric"
+    },
+    {
+      "id": "trainer-ea2ddc18-e266-48ea-979b-a3dfb1468a83",
+      "label": "Nusrettin Yilmaz"
+    }
+  ]
+}
