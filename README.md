@@ -49,6 +49,16 @@ Schritt-für-Schritt-Anleitung steht direkt im Formular. Der Token wird nicht
 im Repository gespeichert; eine gemerkte Kopie bleibt mit dem Adminpasswort
 verschlüsselt im jeweiligen Browser.
 
+### Sammel-Export
+
+Nach dem Entsperren der Adminseite erstellt „Stundenzettel für alle erstellen“
+die PDFs aller ausgewählten Trainer und Spieler für einen Monat oder ein ganzes
+Jahr als ZIP-Datei, optional gefiltert nach Mannschaft. Dafür ist kein
+GitHub-Token nötig. Die Funktion liegt in `site/assets/admin-bulk.js` und nutzt
+die PDF-Erzeugung aus `site/assets/pdf-export-*.js`. Sie ist nur in dieser
+öffentlichen Build-Ausgabe ergänzt und muss bei Frontend-Updates aus dem privaten
+Quellprojekt übernommen werden.
+
 Die Online-Verwaltungsdaten unter `site/admin/` und die Trainerdateien unter
 `site/trainers/` sind maßgeblich. Bei Frontend-Updates niemals durch ältere
 Seed-Dateien aus dem privaten Quellprojekt ersetzen.
