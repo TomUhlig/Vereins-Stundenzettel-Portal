@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "id": "trainer-9eea562d-6b0f-445d-9956-c82f83855c82",
+  "kdf": "PBKDF2-SHA256",
+  "iterations": 600000,
+  "cipher": "AES-256-GCM",
+  "salt": "mpk3vJBcD+oy6AC9OW0tgw==",
+  "iv": "j/Vnp2P4wyqqd9mx",
+  "ciphertext": "llZEnDNl18gAcMxYWSuk0P/HiiRunNVexbp3vMqgMybhx3mxk5Ec7v1ZD7LuBpluk65TPu2ejMTcIKxSwiF1OHYKGBGTJ/NHs+uou56E+h+pvahHS6lx/GI3ZN2l50UqqK7TnQjSP6W1j3YlTlM+AXBraNnABk2DLcB09w2XoyWG77oTMgBn/k58kudiYXPLrezKt3OPaPVMWAhq431ga4hjFJbjKWAzKz3qO8Yvo9CaYinvKIeTbWrA5jih10ZS7extAeCzijrOLMD8GMnirMTXHqxxHOt1Oqlnt+vNp7XQWBwSy+KVgaszIbA4CX5hkYogRcBnmvTAToT53BSXf3buagU0ITKJFSgMN0j6OeKiuEFhnD+ywUwAUU0ru/U="
+}

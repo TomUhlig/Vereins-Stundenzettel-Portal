@@ -2,12 +2,28 @@
   "version": 1,
   "coaches": [
     {
+      "id": "trainer-e8bc3476-24cd-4d08-a888-bf9100e540e9",
+      "label": "Christopher Heermann"
+    },
+    {
+      "id": "trainer-9eea562d-6b0f-445d-9956-c82f83855c82",
+      "label": "Francis Reimann"
+    },
+    {
+      "id": "trainer-723eee8a-830e-4e33-abb9-ab067ee444b9",
+      "label": "Kevin Klass"
+    },
+    {
       "id": "marko-puskaric",
       "label": "Marko Puskaric"
     },
     {
       "id": "trainer-ea2ddc18-e266-48ea-979b-a3dfb1468a83",
       "label": "Nusrettin Yilmaz"
+    },
+    {
+      "id": "trainer-5049c328-1ea2-4e8c-ae89-0ac54cb02b1f",
+      "label": "Yannick Jerrentrup"
     }
   ]
 }
