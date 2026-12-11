@@ -59,6 +59,13 @@ die PDF-Erzeugung aus `site/assets/pdf-export-*.js`. Sie ist nur in dieser
 öffentlichen Build-Ausgabe ergänzt und muss bei Frontend-Updates aus dem privaten
 Quellprojekt übernommen werden.
 
+### Vereinsvorlage
+
+`site/template.pdf` ist der Stundennachweis vom 05.01.2026 (US-Letter,
+Rüggesiek 20 B). Die Eintragspositionen dafür sind in `site/assets/portal-*.js` und
+`site/assets/pdf-export-*.js` angepasst und müssen bei Frontend-Updates aus dem
+privaten Quellprojekt übernommen werden.
+
 Die Online-Verwaltungsdaten unter `site/admin/` und die Trainerdateien unter
 `site/trainers/` sind maßgeblich. Bei Frontend-Updates niemals durch ältere
 Seed-Dateien aus dem privaten Quellprojekt ersetzen.

@@ -1,7 +1,7 @@
 // Sammel-Export: Stundenzettel aller Trainer/Spieler in einer ZIP-Datei.
 // Nutzt die bereits entschlüsselten Verwaltungsdaten der Adminseite
 // (Ereignis "admin-state") und dieselbe PDF-Erzeugung wie das Trainerportal.
-import { buildMonthPdf, JSZip } from "./pdf-export-3ccfd467.js";
+import { buildMonthPdf, JSZip } from "./pdf-export-739077ff.js";
 import { s as sessionsFor, M as MONTHS } from "./schedule-BgcZKbDY.js";
 
 const $ = (id) => document.getElementById(id);
