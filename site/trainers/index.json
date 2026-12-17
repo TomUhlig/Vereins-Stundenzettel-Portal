@@ -2,6 +2,10 @@
   "version": 1,
   "coaches": [
     {
+      "id": "trainer-87cc3c3e-db33-4e35-aa9b-28f99120a431",
+      "label": "Arian Keller"
+    },
+    {
       "id": "trainer-e8bc3476-24cd-4d08-a888-bf9100e540e9",
       "label": "Christopher Heermann"
     },
